@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Katılımcı · Canlı Ders Motoru</title>
+  <link rel="stylesheet" href="stil/temel.css">
+  <link rel="stylesheet" href="stil/telefon.css">
+  <link rel="stylesheet" href="stil/katilimci.css">
+</head>
+<body class="katilimci kilitli">
+  <header class="tel-ust">
+    <div class="ust-yazi"><b>Katılımcı</b><small id="slayt-no"></small></div>
+    <span id="baglanti-rozeti" class="rozet orta">…</span>
+  </header>
+  <nav id="sekmeler" class="sekmeler" role="tablist">
+    <button type="button" role="tab" data-sekme="slayt" aria-selected="true">Slayt</button>
+    <button type="button" role="tab" data-sekme="istemler" aria-selected="false">İstemler</button>
+    <button type="button" role="tab" data-sekme="dosyalar" aria-selected="false">Dosyalar</button>
+  </nav>
+  <p id="bitti-bandi" class="bitti-bandi" hidden>Ders bitti. İçeriğe bakmaya devam edebilirsiniz.</p>
+  <main id="icerik" class="icerik"><p>Bağlanıyor…</p></main>
+  <nav id="gezinme" class="alt-gezinme katilimci-gezinme">
+    <button type="button" id="geri" class="ikincil" aria-label="Önceki slayt">◀</button>
+    <button type="button" id="egitmene-git" class="vurgu" hidden>Eğitmenin slaytına git</button>
+    <button type="button" id="ileri" class="ikincil" aria-label="Sonraki slayt">▶</button>
+  </nav>
+  <script type="module" src="motor/gorunum-katilimci.js"></script>
+</body>
+</html>

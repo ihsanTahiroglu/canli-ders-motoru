@@ -1,0 +1,101 @@
+/* Etkinlik sonuçları (tahta tuvalinde ve eğitmen önizlemesinde aynı ölçüde çizilir). */
+.etkinlik-alani { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
+.etkinlik-ipucu { flex: none; margin: 0 !important; font-size: 20px; color: var(--soluk); }
+.etkinlik-ipucu .sayac { font-weight: 800; color: var(--ana); font-size: 26px; }
+.bekleme-yazisi { text-align: center; font-size: 28px; color: var(--soluk); margin: 0; }
+
+/* Oylama / yoklama */
+.secenek-sonuclari { list-style: none; padding: 0 !important; margin: 0; font-size: 30px; max-height: 100%; overflow: hidden; }
+.secenek-sonuclari li {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) 380px 150px;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 18px;
+  margin: 0 0 12px !important;
+  border-radius: 12px;
+  background: #F4F7FA;
+}
+.secenek-sonuclari .harf {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--ana);
+  color: #fff;
+  font-size: 26px;
+}
+.secenek-sonuclari .secenek-yazi { line-height: 1.2; }
+.secenek-sonuclari .cubuk { height: 26px; background: #E3E8EF; border-radius: 13px; overflow: hidden; }
+.secenek-sonuclari .cubuk i { display: block; height: 100%; background: var(--vurgu); border-radius: 13px; transition: width .5s; }
+.secenek-sonuclari .deger { text-align: right; font-weight: 800; color: var(--ana); }
+.secenek-sonuclari .deger small { font-weight: 500; color: var(--soluk); font-size: .7em; }
+.secenek-sonuclari li.dogru { background: #DCF2E6; box-shadow: inset 0 0 0 3px var(--iyi); }
+.secenek-sonuclari li.dogru .harf, .secenek-sonuclari li.dogru .cubuk i { background: var(--iyi); }
+.secenek-sonuclari li.soluk { opacity: .5; }
+.aciklama {
+  margin: 14px 0 0 !important;
+  padding: 14px 20px;
+  font-size: 24px;
+  background: #FFF6E6;
+  border-left: 8px solid var(--ikincil);
+  border-radius: 0 10px 10px 0;
+}
+
+/* 1–5 ölçek */
+.olcek-sonucu { display: flex; align-items: flex-end; gap: 60px; justify-content: center; height: 100%; max-height: 440px; }
+.olcek-sutunlari { list-style: none; padding: 0 !important; margin: 0; display: flex; gap: 28px; height: 100%; }
+.olcek-sutunlari li { width: 120px; display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 0 !important; }
+.olcek-sutunlari .sutun { flex: 1; width: 100%; background: #EEF2F6; border-radius: 12px; display: flex; align-items: flex-end; overflow: hidden; }
+.olcek-sutunlari .sutun i { display: block; width: 100%; background: var(--vurgu); transition: height .5s; }
+.olcek-sutunlari b { font-size: 34px; color: var(--ana); }
+.olcek-sutunlari small { font-size: 22px; color: var(--soluk); }
+.ortalama { display: flex; flex-direction: column; align-items: center; padding-bottom: 60px; }
+.ortalama small { font-size: 22px; color: var(--soluk); }
+.ortalama b { font-size: 120px; color: var(--ana); line-height: 1; }
+.olcek-uclari { display: flex; justify-content: space-between; font-size: 20px; color: var(--soluk); margin: 10px 0 0 !important; }
+
+/* Kelime bulutu */
+.kelime-bulutu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  align-items: baseline;
+  gap: 10px 30px;
+  height: 100%;
+  overflow: hidden;
+  font-weight: 800;
+  line-height: 1.1;
+}
+.kelime { white-space: nowrap; }
+.kelime.renk-0 { color: var(--ana); }
+.kelime.renk-1 { color: var(--vurgu-koyu); }
+.kelime.renk-2 { color: #A0610B; }
+.kelime.renk-3 { color: #5B3F8C; }
+
+/* Fikir panosu */
+.pano-kartlari {
+  list-style: none;
+  padding: 0 !important;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 150px;
+  gap: 16px;
+  max-height: 100%;
+  overflow: hidden;
+}
+.pano-kartlari li {
+  margin: 0 !important;
+  padding: 16px 18px;
+  font-size: 21px;
+  line-height: 1.3;
+  background: #FFF4D6;
+  border-radius: 10px;
+  box-shadow: 0 2px 0 #EBD9A8;
+  overflow: hidden;
+}
+.pano-kartlari li:nth-child(3n+2) { background: #E2F3F6; box-shadow: 0 2px 0 #BFDDE3; }
+.pano-kartlari li:nth-child(3n) { background: #ECE8F6; box-shadow: 0 2px 0 #D2CBE6; }

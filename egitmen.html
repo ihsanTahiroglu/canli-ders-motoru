@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Eğitmen · Canlı Ders Motoru</title>
+  <link rel="stylesheet" href="stil/temel.css">
+  <link rel="stylesheet" href="stil/tahta.css">
+  <link rel="stylesheet" href="stil/etkinlik.css">
+  <link rel="stylesheet" href="stil/telefon.css">
+  <link rel="stylesheet" href="stil/egitmen.css">
+</head>
+<body class="egitmen">
+  <header class="tel-ust">
+    <div class="ust-yazi"><b id="ders-adi">Yükleniyor…</b><small id="slayt-bilgi"></small></div>
+    <span id="baglanti-rozeti" class="rozet orta">…</span>
+    <button type="button" id="menu-ac" class="ikincil" aria-haspopup="dialog">Menü</button>
+  </header>
+  <div id="kilit-bandi" class="kilit-bandi"></div>
+  <main id="kart-alani" class="kart-alani">
+    <div id="onizleme" class="onizleme" aria-label="Tahta önizlemesi"><div id="onizleme-tuval" class="tuval onizleme-tuval"></div></div>
+    <section id="kilavuz" class="kilavuz-karti" aria-label="Kılavuz"></section>
+    <section id="etkinlik-denetimi" class="etkinlik-denetimi" hidden aria-label="Etkinlik denetimi"></section>
+  </main>
+  <nav class="alt-gezinme">
+    <button type="button" id="onceki" class="ikincil">◀ Önceki</button>
+    <button type="button" id="sonraki" class="birincil">Sonraki ▶</button>
+  </nav>
+  <dialog id="menu" class="menu">
+    <div class="menu-ust"><h2>Menü</h2><button type="button" id="menu-kapat" class="ikincil">Kapat</button></div>
+    <section>
+      <h3>Tahtayı eşle</h3>
+      <p class="kucuk">Sınıf bilgisayarında <b>tahta.html</b> sayfasını açın; ekrandaki kodu girin.</p>
+      <form id="esle-formu" class="esle-formu" autocomplete="off">
+        <input name="kod" maxlength="7" placeholder="ABC 123" aria-label="Eşleme kodu" required>
+        <button type="submit" class="birincil">Eşle</button>
+      </form>
+      <p id="esle-sonuc" class="kucuk" role="status"></p>
+      <p class="dugme-satiri"><a id="tahta-ac" class="dugme ikincil" target="_blank" rel="noopener">Tahtayı bu cihazda aç</a>
+        <button type="button" id="tahta-kopyala" class="ikincil">Tahta bağlantısını kopyala</button></p>
+    </section>
+    <section>
+      <h3>Katılımcı bağlantısı</h3>
+      <div id="katilimci-qr" class="kucuk-qr"></div>
+      <button type="button" id="katilimci-kopyala" class="ikincil">Bağlantıyı kopyala</button>
+    </section>
+    <section>
+      <label class="secenek-satiri"><input type="checkbox" id="kisa-kilavuz"> Kısa kılavuz (yalnız AMAÇ ve sorular)</label>
+    </section>
+    <section>
+      <h3>Slaytlar</h3>
+      <ol id="slayt-listesi" class="slayt-listesi"></ol>
+    </section>
+    <section><button type="button" id="dersi-bitir" class="tehlikeli">Dersi bitir</button></section>
+  </dialog>
+  <script src="motor/ucuncu-taraf/qrcode.js"></script>
+  <script type="module" src="motor/gorunum-egitmen.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Sitede listelenen kurslar. Yeni kurs eklemek için klasörünü açıp buraya satır ekleyin.
+kurslar:
+  - id: marifet-m15
+    klasor: marifet-m15

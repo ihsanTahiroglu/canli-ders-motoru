@@ -1,0 +1,14 @@
+# Kurs tanımı. Motor bu dosyayı okur; ders dosyaları dersler/ altındadır.
+id: marifet-m15
+ad: "MARİFET Modül 15 · Yetişkin Eğitimi"
+kisa_ad: "MARİFET M15"
+# Kurum logosu bilerek yok: izin belgesi olmadan logo eklenmez (CLAUDE.md → Yasaklar).
+kurum: ""
+tema:
+  ana: "#0E2551"
+  vurgu: "#0E8FA2"
+  ikincil: "#E8A33D"
+dersler:
+  - id: ders-01
+    dosya: dersler/ders-01.md
+    baslik: "Yetişkin Nasıl Öğrenir? Andragojinin Temel Varsayımları"

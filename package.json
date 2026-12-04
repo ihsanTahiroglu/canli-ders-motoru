@@ -1,0 +1,15 @@
+{
+  "name": "canli-ders-motoru",
+  "private": true,
+  "type": "module",
+  "description": "Derlemesiz statik canlı ders motoru. Bağımlılıklar yalnız testler içindir; site bunlarsız çalışır.",
+  "scripts": {
+    "dogrula": "node scripts/dogrula.mjs",
+    "satir-denetimi": "node scripts/satir-denetimi.mjs",
+    "test": "node testler/uc-gorunum.mjs"
+  },
+  "devDependencies": {
+    "aedes": "^0.51.3",
+    "ws": "^8.18.0"
+  }
+}

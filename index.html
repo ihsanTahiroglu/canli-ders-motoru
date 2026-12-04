@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canlı Ders Motoru</title>
+  <link rel="stylesheet" href="stil/temel.css">
+  <link rel="stylesheet" href="stil/telefon.css">
+</head>
+<body class="giris">
+  <header class="giris-ust">
+    <h1>Canlı Ders Motoru</h1>
+    <p>Tek ders dosyasından tahta sunumu, eğitmen kılavuzu ve katılımcı ekranı.</p>
+  </header>
+  <main>
+    <p id="uyari" class="uyari" hidden></p>
+    <section id="oturumlar" class="kart" hidden>
+      <h2>Bu cihazda başlattığınız oturumlar</h2>
+      <ul></ul>
+    </section>
+    <div id="kurslar"><p>Yükleniyor…</p></div>
+    <section class="kart">
+      <h2>Nasıl kullanılır?</h2>
+      <ol>
+        <li><b>Telefonunuzda</b> bir dersi “Eğitmen olarak başlat”. Oturum anahtarı yalnız bu telefonda saklanır.</li>
+        <li><b>Sınıf bilgisayarında</b> <a href="tahta.html">tahta sayfasını</a> açın; ekrandaki 6 haneli kodu telefonda <i>Menü → Tahtayı eşle</i> bölümüne girin.</li>
+        <li>Katılımcılar tahtadaki QR kodu okutur. Hazır olunca telefondan <b>Dersi başlat</b>.</li>
+      </ol>
+      <label class="secenek-satiri"><input type="checkbox" id="yalniz-yerel"> Ağ kullanma: yalnız bu bilgisayardaki sekmeler eşlensin (deneme ve sunum provası için)</label>
+    </section>
+  </main>
+  <footer class="giris-alt">Resmî bir kurum yayını değildir. Yanıtlar anonimdir; ad toplanmaz.</footer>
+  <script type="module" src="motor/giris.js"></script>
+</body>
+</html>

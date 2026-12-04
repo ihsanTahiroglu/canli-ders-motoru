@@ -1,0 +1,73 @@
+/* Telefon görünümlerinin (eğitmen, katılımcı, ana sayfa) ortak düzeni. */
+body.egitmen, body.katilimci, body.giris { font-size: 17px; }
+
+.tel-ust {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  padding-top: max(8px, env(safe-area-inset-top));
+  background: var(--ana);
+  color: #fff;
+}
+.ust-yazi { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; }
+.ust-yazi b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 15px; }
+.ust-yazi small { font-size: 13px; color: #C7D3E8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tel-ust .ikincil { min-height: 36px; padding: 6px 12px; }
+
+.alt-gezinme {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+  padding: 10px 12px;
+  padding-bottom: max(10px, env(safe-area-inset-bottom));
+  background: rgba(244, 246, 249, .97);
+  border-top: 1px solid var(--cizgi);
+}
+.alt-gezinme button { flex: 1; min-height: 52px; font-size: 18px; }
+
+.kart {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  margin: 12px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .06);
+  overflow-wrap: anywhere;
+}
+.kart h2 { margin: 0 0 10px; font-size: 20px; color: var(--ana); }
+
+/* ---------- Ana sayfa ---------- */
+body.giris main { max-width: 760px; margin: 0 auto; padding-bottom: 32px; }
+.giris-ust { background: var(--ana); color: #fff; padding: 28px 20px; text-align: center; }
+.giris-ust h1 { margin: 0 0 6px; font-size: 28px; }
+.giris-ust p { margin: 0; color: #C7D3E8; }
+.ders-listesi { list-style: none; padding: 0; margin: 0; }
+.ders-listesi li { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 0; border-top: 1px solid var(--cizgi); }
+.ders-adi { display: flex; flex-direction: column; font-weight: 650; }
+.ders-adi small { color: var(--soluk); font-weight: 500; }
+.ders-dugmeleri { display: flex; flex-wrap: wrap; gap: 8px; }
+.uyari { margin: 12px; padding: 12px; background: #FDE2E1; color: var(--kotu); border-radius: 10px; }
+.giris-alt { text-align: center; font-size: 13px; color: var(--soluk); padding: 0 16px 24px; }
+
+/* ---------- Ortak kart içeriği ---------- */
+.etiket { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--vurgu-koyu); }
+.kart-baslik { margin: 0 0 12px; font-size: 22px; line-height: 1.25; color: var(--ana); }
+.kart-baslik.buyuk { font-size: 28px; }
+.kart table { width: 100%; border-collapse: collapse; font-size: 14px; display: block; overflow-x: auto; }
+.kart th { background: var(--ana); color: #fff; text-align: left; padding: 6px 8px; }
+.kart td { padding: 6px 8px; border-bottom: 1px solid var(--cizgi); vertical-align: top; }
+.kart .kutu { display: block; margin: 12px 0; padding: 10px 12px; background: #FFF6E6; border-left: 6px solid var(--ikincil); border-radius: 0 10px 10px 0; }
+.kart .kutu-baslik { display: block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #8A5A00; }
+.kart ul, .kart ol { padding-left: 1.3em; }
+.kart li { margin-bottom: 6px; }
+.kart figure { margin: 12px 0; }
+.kart figure img { max-width: 100%; height: auto; }
+.kaynak { font-size: 13px; color: var(--soluk); }
+pre { overflow-wrap: anywhere; }
