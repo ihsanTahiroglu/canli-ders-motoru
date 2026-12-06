@@ -28,6 +28,7 @@ Türkçe hizmet içi eğitimler için tek ders dosyasından üç görünüm üre
 
 ## Komutlar
 - İçerik değişikliğinden sonra: `node scripts/dogrula.mjs` (hata = çıkış kodu 1).
+- Tekrarlanan işler için beceriler: `.claude/skills/` (referans-analizi, ders-yazimi, canli-ders-motoru, tahta-tasarimi, kurs-yayini, egitim-materyali).
 - Kod değişikliğinden sonra: `node scripts/satir-denetimi.mjs` ve `npm install && node testler/uc-gorunum.mjs`.
 - Testler `testler/cikti/` altına ekran görüntüsü ve `rapor.md` yazar. Görsel değişiklikte görüntülere BAKILIR; otomatik ölçüm tek başına yeterli sayılmaz.
 - Yerelde açmak: `python3 -m http.server 8000` → `http://localhost:8000`. `file://` ile çalışmaz (fetch ve Web Crypto).
