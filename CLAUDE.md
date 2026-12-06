@@ -21,6 +21,7 @@ Türkçe hizmet içi eğitimler için tek ders dosyasından üç görünüm üre
 ## Ders biçimi (özet; ayrıntı `docs/ders-bicimi.md`)
 - YAML ön bilgi: `id, baslik, sure, akis[] (sure, ad, amac), kazanimlar[], dosyalar[], kapanis[], otomatik_kilavuz`.
 - `# Aşama adı` = `akis[]`'teki aşama, AYNI sırada ve AYNI adla. `## Başlık` = slayt.
+- **Etkinlik slaytında en fazla 3 kılavuz kalemi** (SÖYLE/YAP/SOR); doğrulama betiği aşanı hata sayar.
 - Kılavuz satırları: `AMAÇ:`, `SÖYLE:`, `YAP:`, `SOR:` + hemen ardından `CEVAP:`, `NOT:`. Ayrıca `ETİKET:`, `KAYNAK:`, `ARAÇ:`, `GÖRSEL: yol | alt yazı`.
 - Etkinlik: ```` ```etkinlik ```` bloğu (YAML): `tur: oylama | yoklama | kelime | pano | olcek`.
 - İstem: ```` ```istem ```` bloğu; `[köşeli parantez]` uyarlanacak yerdir.

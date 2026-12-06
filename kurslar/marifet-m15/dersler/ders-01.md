@@ -64,8 +64,7 @@ SÖYLE: Bir şey anlatmadan önce sizin görüşünüzü almak istiyorum. Doğru
 
 ## Yetişkinler, çocuklarla aynı yoldan mı öğrenir?
 SÖYLE: Telefonunuzda dört seçenek var. İçinizden ilk geleni seçin; gerekçeyi sonra konuşacağız.
-YAP: Oyların üçte ikisi gelene kadar bekleyin. Sonucu göstermeden önce “Sonuçlar gelince yorumlayacağız” deyin.
-YAP: Sonucu gösterin. Açıklama yapmayın; yalnızca en çok ve en az seçilen seçeneği okuyun.
+YAP: Oyların üçte ikisi gelince SONUCU GÖSTER'e basın. Açıklama yapmayın; en çok ve en az seçileni okuyun.
 SOR: “Tamamen farklı” diyen biri gerekçesini paylaşır mı?
 CEVAP: Tipik gerekçe: “Yetişkin neden öğrendiğini bilmek ister.” Bu cümleyi tahtaya not edin; 3. aşamada geri döneceksiniz.
 
@@ -85,9 +84,8 @@ aciklama: "Bu oylamanın doğru yanıtı yok. Dersin sonunda aynı soruya yenide
 SÖYLE: Andragojinin ilk dersi şudur: yetişkinin deneyimi bir kaynaktır. O yüzden tanımdan değil, sizden başlıyoruz.
 
 ## Yetişkinken bir şeyi gerçekten öğrendiğiniz an
-SÖYLE: Yetişkinken bir şeyi gerçekten öğrendiğiniz bir anı düşünün. Bir kurs olabilir, bir usta, bir hata, bir video…
-SÖYLE: O anı tek kelimeyle yazın. En fazla iki kelime girebilirsiniz.
-YAP: 60 saniye bekleyin. Bulut oluşunca en büyük üç kelimeyi yüksek sesle okuyun.
+SÖYLE: Yetişkinken bir şeyi gerçekten öğrendiğiniz bir anı düşünün: bir kurs, bir usta, bir hata… O anı en fazla iki kelimeyle yazın.
+YAP: 60 saniye bekleyin; en büyük üç kelimeyi yüksek sesle okuyun.
 SOR: Bu kelimelerin kaçı bir “ihtiyaç” ya da “sorun” anlatıyor?
 CEVAP: Genellikle “ihtiyaç, mecburiyet, hata, iş, çocuğum” gibi kelimeler öne çıkar: yetişkin, işine yarayacağını gördüğünde öğrenir.
 
@@ -143,9 +141,7 @@ CEVAP: Çoğunlukla “öğrenme ihtiyacı”: eğitimler genellikle “neden”
 NOT: Kaynak: Knowles, Holton ve Swanson (2015). İlk sürümde dört varsayım vardı; motivasyon ve öğrenme ihtiyacı sonradan eklendi. [DOĞRULA] Ekleme yılları (1984 / 1989) baskılara göre farklı aktarılır.
 
 ## Vaka: hangi varsayım göz ardı edildi?
-SÖYLE: Bir vaka okuyacağım; telefonunuzdan en uygun yanıtı seçin.
-YAP: Vakayı yüksek sesle okuyun. 45 saniye verin.
-YAP: Sonucu gösterin, sonra DOĞRU YANITI AÇ düğmesine basın.
+YAP: Vakayı yüksek sesle okuyun, 45 saniye verin; sonra DOĞRU YANITI AÇ düğmesine basın.
 SOR: “Öğrenme ihtiyacı” seçenler neden seçti?
 CEVAP: Makul bir gerekçe: eğitmen neden öğrenildiğini de söylemiyor. Ama vakadaki en belirgin eksik, 20 yıllık deneyimin hiç kullanılmaması.
 
@@ -209,8 +205,7 @@ CEVAP: Öncülü düzelten model doğru davranmıştır. 9 ilke ya da kesin sayf
 
 ## Açılışınızı paylaşın (gönüllü)
 SÖYLE: Yeniden yazdığınız açılışın ilk cümlesini panoya ekleyin. Ad sorulmuyor; paylaşmak gönüllü.
-YAP: Panoda iki örneği yüksek sesle okuyun. Her birinde hangi varsayımın güçlendiğini sorun.
-YAP: Uygunsuz bir kayıt olursa telefonunuzdan GİZLE düğmesine basın.
+YAP: Panodan iki örnek okuyun; hangi varsayımın güçlendiğini sorun. Uygunsuz kaydı “Pano kayıtları”ndan gizleyin.
 
 ```etkinlik
 tur: pano

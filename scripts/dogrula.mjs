@@ -41,6 +41,10 @@ for (const girdi of katalog.kurslar || []) {
     const deste = desteOlustur(ders, kurs);
     for (const s of deste) {
       if (s.gorsel && !(await varMi(join(kursKlasoru, s.gorsel.yol)))) hata(`${dersGirdisi.dosya}: görsel yok → ${s.gorsel.yol}`);
+      // İçerik kuralı (K-17): etkinlik slaytında en fazla 3 kılavuz kalemi; telefon kartı kaydırmadan sığsın.
+      if (s.tur === 'etkinlik' && s.kilavuz.length > 3) {
+        hata(`${dersGirdisi.dosya} satır ${s.satir}: "${s.baslik}" etkinlik slaytında ${s.kilavuz.length} kılavuz kalemi var (en fazla 3)`);
+      }
       if (['icerik', 'etkinlik', 'istem', 'bolum'].includes(s.tur) && !s.kilavuz.length) {
         console.warn(`UYARI ${dersGirdisi.dosya}: "${s.baslik}" slaytında kılavuz (SÖYLE/YAP/SOR) yok`);
       }

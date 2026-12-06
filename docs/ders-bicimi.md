@@ -57,7 +57,7 @@ CEVAP: Beklenen cevap.          ← SOR'dan hemen sonra
 NOT: Kaynak, B planı, [DOĞRULA] ← yalnız eğitmen
 ```
 
-Kılavuz satırları yazıldıkları sırayla eğitmen kartına dizilir. Tahtada ve katılımcı ekranında **hiç görünmezler**.
+Etkinlik slaytında en fazla **3** kılavuz kalemi (SÖYLE/YAP/SOR) yazın; eğitmen kartı telefonda kaydırmadan sığsın. Kılavuz satırları yazıldıkları sırayla eğitmen kartına dizilir. Tahtada ve katılımcı ekranında **hiç görünmezler**.
 
 ## Etkinlikler
 

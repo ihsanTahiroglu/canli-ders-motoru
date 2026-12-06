@@ -63,7 +63,7 @@ function moderasyonHtml(etkinlik, ozet, kayit) {
       <p class="kucuk">${ozet.kelimeler.slice(0, 30).map(([k, s]) => `${kacis(k)} <small>×${s}</small>`).join(' · ')}</p></details>`;
   }
   const kayitlar = ozet.kayitlar || [];
-  return `<details class="moderasyon" open><summary>Pano kayıtları (${kayitlar.length})${gizliSayisi ? ` · ${gizliSayisi} gizli` : ''}</summary>
+  return `<details class="moderasyon"><summary>Pano kayıtları (${kayitlar.length})${gizliSayisi ? ` · ${gizliSayisi} gizli` : ''}</summary>
     <ul>${kayitlar.map((k) => `<li><span>${kacis(k.metin)}</span>
       <button type="button" data-komut="gizle" data-anahtar="${kacis(k.anahtar)}" class="kucuk-dugme">Gizle</button></li>`).join('')}</ul>
     </details>`;

@@ -64,3 +64,8 @@ Biçim: **K-NN · tarih · karar** → gerekçe → değerlendirilen alternatif 
 - **Gerekçe:** İlk test turunda 5 slaytta eğitmen kartı kaydırma gerektiriyordu (4'ü etkinlik). Etkinlik slaytında önizleme 300 px'ten 150 px'e iner; sonuçlar zaten tahtada ve denetim panelindeki yanıt sayısında görünür. Kullanıcı onayıyla seçildi.
 - **Alternatif:** Denetim düğmelerini kılavuzun üstüne almak. Reddedildi: eğitmen önce ne söyleyeceğini görmeli.
 - **Sonuç:** Toplam fazla yükseklik 693 px → 492 px. 5 slayt hâlâ kaydırma istiyor (51–195 px); kalan neden kılavuz metninin uzunluğu. Tam çözüm içerik tarafında: etkinlik slaytlarında en fazla 3 kılavuz kalemi ya da “kısa kılavuz” modu.
+
+### K-17 · 2026-12-06 · İçerik kuralı: etkinlik slaytında en fazla 3 kılavuz kalemi
+- **Gerekçe:** K-16 sonrası kalan kaydırmanın nedeni kılavuz uzunluğuydu. Kural `scripts/dogrula.mjs`'te hata olarak denetlenir. Örnek dersteki 4 kalemli üç slayt birleştirilerek kısaltıldı. Pano moderasyon listesi varsayılan kapalı (bir dokunuşla açılır). Kullanıcı seçimi.
+- **Bedel:** Uzun yönergeler tek kaleme sıkışabilir; ayrıntı NOT'a taşınmalı.
+- **Sonuç:** Kaydırma gereken slayt 5 → 2 (6. slayt +15 px, 12. içerik slaytı +54 px; kural yalnız etkinlik slaytlarına uygulanıyor).
